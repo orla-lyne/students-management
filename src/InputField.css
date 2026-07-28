@@ -1,0 +1,22 @@
+.input-field-group {
+     display: flex;
+      flex-direction: column; 
+      margin-bottom: 16px;
+       width: 100%;
+     }
+.input-label {
+     margin-bottom: 6px;
+      font-size: 14px;
+       font-weight: 600;
+        color: #444; 
+    }
+.input-element, .select-element {
+     padding: 10px 12px;
+      border: 1px solid #ccc;
+       border-radius: 6px; font-size:
+        15px; outline: none;
+         background: white;
+        
+        }
+.input-element:focus, .select-element:focus { 
+    border-color: #3b82f6; }

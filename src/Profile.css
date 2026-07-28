@@ -1,0 +1,31 @@
+.profile-page {
+     max-width: 500px;
+      margin: 0 auto; 
+    }
+.profile-card { 
+    background: white;
+     padding: 32px;
+      border-radius: 8px;
+       text-align: center;
+        margin-top: 16px; 
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
+    }
+.profile-pic { 
+    font-size: 64px;
+     margin-bottom: 12px;
+     }
+.dept-tag { 
+    color: #2563eb; 
+    background: #eff6ff;
+     display: inline-block; 
+     padding: 4px 12px;
+      border-radius: 9999px;
+       font-size: 13px; margin: 8px 0 20px;
+        font-weight: 500; }
+.profile-meta { text-align: left;
+     font-size: 14px;
+      border-top: 1px solid #f3f4f6;
+       padding-top: 16px; display: flex;
+        flex-direction: column;
+         gap: 10px;
+         }
